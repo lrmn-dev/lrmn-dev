@@ -21,6 +21,14 @@
 
 <br />
 
+### Focus · Напрямки · Направления
+
+<p align="center">
+  <img src="./assets/focus.svg" alt="Frontend, Backend, Automation" width="100%" />
+</p>
+
+<br />
+
 ### Stack · Стек
 
 <p align="left">
@@ -50,8 +58,8 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[portfolio](https://github.com/lareeman-del/portfolio)** | `HTML` `CSS` `JS` | Personal portfolio website · [Live Demo](https://lareeman-del.github.io/portfolio/) |
-| **[hermes-infrlo](https://github.com/lareeman-del/hermes-infrlo)** | `Shell` `Python` | Deployment setup & dashboard tooling for Hermes Agent |
+| **[portfolio](https://github.com/lareeman-del/portfolio)** | `HTML` `CSS` `JS` | Personal developer portfolio website · [Live Demo](https://lareeman-del.github.io/portfolio/) |
+| **[hermes-infrlo](https://github.com/lareeman-del/hermes-infrlo)** | `Shell` `Python` | Automated deployment & dashboard tooling for Hermes Agent |
 
 <br />
 
