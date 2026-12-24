@@ -58,6 +58,7 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| **[fullstack-snippets](https://github.com/lareeman-del/fullstack-snippets)** | `TS` `React` `Node` `Python` | Production-ready zero-dependency Full-Stack utilities |
 | **[portfolio](https://github.com/lareeman-del/portfolio)** | `HTML` `CSS` `JS` | Personal developer portfolio website · [Live Demo](https://lareeman-del.github.io/portfolio/) |
 | **[hermes-infrlo](https://github.com/lareeman-del/hermes-infrlo)** | `Shell` `Python` | Automated deployment & dashboard tooling for Hermes Agent |
 
