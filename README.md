@@ -1,74 +1,73 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=lareeman-del&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="header" />
-
 <p align="center">
-  <a href="https://github.com/lareeman-del">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!+%D0%AF+%E2%80%94+full-stack+%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA+%F0%9F%91%8B;Frontend+%2B+Backend+%3D+%E2%9D%A4%EF%B8%8F;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+%D1%81%D0%B0%D0%B9%D1%82%D1%8B+%D0%B8+%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F" alt="Typing SVG" />
-  </a>
+  <img src="./assets/header.svg" alt="lareeman-del — Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lareeman-del&style=flat-square&color=58A6FF" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/lareeman-del?style=flat-square&color=58A6FF&label=Followers" alt="Followers" />
+  <a href="https://lareeman-del.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=E6EDF3&labelColor=0D1117" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Role-Full--Stack-161B22?style=flat-square&labelColor=0D1117" alt="Full-Stack" />
+  <img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20UA%20%C2%B7%20RU-161B22?style=flat-square&labelColor=0D1117" alt="Languages" />
+  <img src="https://komarev.com/ghpvc/?username=lareeman-del&style=flat-square&color=161B22&labelColor=0D1117&label=Views" alt="Profile Views" />
 </p>
 
----
+<br />
 
-### 🙋‍♂️ Обо мне
+### About · Про мене · Обо мне
 
-- 🔭 Сейчас работаю над: **своими проектами и портфолио**
-- 🌱 Изучаю: **новые фреймворки и лучшие практики full-stack разработки**
-- 💡 Люблю: **чистый код, минималистичный дизайн и автоматизацию**
-- ⚡ Факт: **говорю на русском, код пишу на всём остальном**
+| | |
+| :--- | :--- |
+| **`EN`** | Full-Stack developer focused on clean architecture, minimalist interfaces, and practical web & automation tools — from responsive frontends to reliable backend APIs. |
+| **`UA`** | Full-Stack розробник. Створюю вебзастосунки, бекенд-сервіси та інструменти автоматизації з акцентом на чистий код і мінімалістичний дизайн. |
+| **`RU`** | Full-Stack разработчик. Создаю веб-приложения, бэкенд-сервисы и инструменты автоматизации с фокусом на чистый код и минималистичный дизайн. |
 
----
+<br />
 
-### 🛠 Стек технологий
+### Stack · Стек
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Shell-161B22?style=flat-square&logo=gnubash&logoColor=E6EDF3" alt="Shell" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=E6EDF3" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS%20Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=58A6FF" alt="VS Code" />
+</p>
+
+<br />
+
+### Selected Projects · Проєкти · Проекты
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[portfolio](https://github.com/lareeman-del/portfolio)** | `HTML` `CSS` `JS` | Personal portfolio website · [Live Demo](https://lareeman-del.github.io/portfolio/) |
+| **[hermes-infrlo](https://github.com/lareeman-del/hermes-infrlo)** | `Shell` `Python` | Deployment setup & dashboard tooling for Hermes Agent |
+
+<br />
+
+### Activity · Активність · Активность
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,nodejs,python,ts,git,vscode,linux&theme=dark" alt="Tech stack" />
-</p>
-
----
-
-### 📊 Статистика
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lareeman-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=lareeman-del&theme=tokyonight&hide_border=true" alt="Streak stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lareeman-del&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=lareeman-del&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lareeman-del&layout=donut&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lareeman-del&layout=compact&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
 </p>
+
+<br />
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lareeman-del&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
 </p>
-
----
-
-### 🏆 Достижения
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lareeman-del&theme=tokyonight&no-frame=true&column=6&margin-w=10" alt="Trophies" />
-</p>
-
----
-
-### 🚀 Проекты
-
-- **[Портфолио](https://github.com/lareeman-del/portfolio)** — мой сайт-портфолио ([смотреть онлайн](https://lareeman-del.github.io/portfolio/))
-
----
-
-### 📫 Контакты
-
-<p>
-  <a href="https://lareeman-del.github.io/portfolio/"><img src="https://img.shields.io/badge/Сайт-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://github.com/lareeman-del"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-- 💬 Telegram: *укажи свой ник*
-- 📧 Email: *укажи свою почту*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer" alt="footer" />
