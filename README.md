@@ -21,6 +21,13 @@
 
 <br />
 
+### Now · Зараз у роботі · Сейчас в работе
+
+- Building lightweight TypeScript & Python developer tools and dark-first UI components.
+- Expanding open-source utilities in [`fullstack-snippets`](https://github.com/lrmn-dev/fullstack-snippets) and refining [`dev-api-starter`](https://github.com/lrmn-dev/dev-api-starter).
+
+<br />
+
 <p align="center">
   <img src="./assets/terminal.svg" alt="lrmn-dev terminal profile" width="100%" />
 </p>
@@ -64,8 +71,10 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| **[dev-api-starter](https://github.com/lrmn-dev/dev-api-starter)** | `Node.js` `TS` `Express` | Zero-bloat REST API template with rate limiting & JSON logging |
+| **[ui-dark-kit](https://github.com/lrmn-dev/ui-dark-kit)** | `React` `TS` `CSS` | Minimalist dark-first UI primitives & obsidian design tokens |
 | **[fullstack-snippets](https://github.com/lrmn-dev/fullstack-snippets)** | `TS` `React` `Node` `Python` | Production-ready zero-dependency Full-Stack utilities |
-| **[portfolio](https://github.com/lrmn-dev/portfolio)** | `HTML` `CSS` `JS` | Personal developer portfolio website · [Live Demo](https://lrmn-dev.github.io/portfolio/) |
+| **[portfolio](https://github.com/lrmn-dev/portfolio)** | `HTML` `CSS` `JS` | Personal dark minimalist portfolio · [Live Site](https://lrmn-dev.github.io/portfolio/) |
 | **[hermes-infrlo](https://github.com/lrmn-dev/hermes-infrlo)** | `Shell` `Python` | Automated deployment & dashboard tooling for Hermes Agent |
 
 <br />
