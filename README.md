@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="lareeman-del — Full-Stack Developer" width="100%" />
+  <img src="./assets/header.svg" alt="lrmn-dev — Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://lareeman-del.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=E6EDF3&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://lrmn-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=E6EDF3&labelColor=0D1117" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Role-Full--Stack-161B22?style=flat-square&labelColor=0D1117" alt="Full-Stack" />
   <img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20UA%20%C2%B7%20RU-161B22?style=flat-square&labelColor=0D1117" alt="Languages" />
-  <img src="https://komarev.com/ghpvc/?username=lareeman-del&style=flat-square&color=161B22&labelColor=0D1117&label=Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=lrmn-dev&style=flat-square&color=161B22&labelColor=0D1117&label=Views" alt="Profile Views" />
 </p>
 
 <br />
@@ -58,21 +58,21 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[fullstack-snippets](https://github.com/lareeman-del/fullstack-snippets)** | `TS` `React` `Node` `Python` | Production-ready zero-dependency Full-Stack utilities |
-| **[portfolio](https://github.com/lareeman-del/portfolio)** | `HTML` `CSS` `JS` | Personal developer portfolio website · [Live Demo](https://lareeman-del.github.io/portfolio/) |
-| **[hermes-infrlo](https://github.com/lareeman-del/hermes-infrlo)** | `Shell` `Python` | Automated deployment & dashboard tooling for Hermes Agent |
+| **[fullstack-snippets](https://github.com/lrmn-dev/fullstack-snippets)** | `TS` `React` `Node` `Python` | Production-ready zero-dependency Full-Stack utilities |
+| **[portfolio](https://github.com/lrmn-dev/portfolio)** | `HTML` `CSS` `JS` | Personal developer portfolio website · [Live Demo](https://lrmn-dev.github.io/portfolio/) |
+| **[hermes-infrlo](https://github.com/lrmn-dev/hermes-infrlo)** | `Shell` `Python` | Automated deployment & dashboard tooling for Hermes Agent |
 
 <br />
 
 ### Activity · Активність · Активность
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lareeman-del&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=lareeman-del&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lrmn-dev&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=lrmn-dev&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lareeman-del&layout=compact&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lrmn-dev&layout=compact&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
 </p>
 
 <br />
