@@ -21,6 +21,12 @@
 
 <br />
 
+<p align="center">
+  <img src="./assets/terminal.svg" alt="lrmn-dev terminal profile" width="100%" />
+</p>
+
+<br />
+
 ### Focus · Напрямки · Направления
 
 <p align="center">
@@ -65,6 +71,10 @@
 <br />
 
 ### Activity · Активність · Активность
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lrmn-dev/lrmn-dev/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=lrmn-dev&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
