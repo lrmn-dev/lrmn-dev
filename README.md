@@ -1,9 +1,14 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="lrmn-dev — Full-Stack Developer" width="100%" />
+  <a href="https://lrmn-dev.github.io/portfolio/" target="_blank">
+    <img src="./assets/header.svg" alt="lrmn-dev — Full-Stack Developer · Live Portfolio" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://lrmn-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=E6EDF3&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://lrmn-dev.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Live%20Portfolio-lrmn--dev.github.io%2Fportfolio%20%E2%86%97-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=161B22" alt="Open Live Portfolio" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Role-Full--Stack-161B22?style=flat-square&labelColor=0D1117" alt="Full-Stack" />
   <img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20UA%20%C2%B7%20RU-161B22?style=flat-square&labelColor=0D1117" alt="Languages" />
   <img src="https://komarev.com/ghpvc/?username=lrmn-dev&style=flat-square&color=161B22&labelColor=0D1117&label=Views" alt="Profile Views" />
